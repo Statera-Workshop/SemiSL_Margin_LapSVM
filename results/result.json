@@ -1,0 +1,17 @@
+{
+ "name": "semib_lapsvm",
+ "group": "SEMISL_B",
+ "stage": "S-fit",
+ "verdict": "pass",
+ "reason": "above the supervised-only reference",
+ "metric": "test top-1 (36 classes, R18 features)",
+ "value": 0.7307,
+ "chance": 0.6916,
+ "first10_loss": 0.40998,
+ "last10_loss": 0.04342,
+ "gpu_h": 0.008,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 07:33",
+ "notes": "LapSVM (Belkin et al. 2006), primal form (Melacci & Belkin 2011): RBF kernel expansion on a 4000-crop subset, squared hinge one-vs-rest + gamma_A ||f||_K + gamma_I f^T L f (kNN 10), Adam on the coefficients (1000 steps); 2671 labelled / 24045 unlabelled crops; seed 777"
+}
